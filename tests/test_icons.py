@@ -300,7 +300,8 @@ runpy.run_module('snowdesktop',run_name='__main__')
              patch.object(p.ctypes,'WinDLL',side_effect=native.dll,create=True), \
              patch.object(p,'_com_call',side_effect=native.call):
             for session,location in enumerate(('original','moved'),1):
-                root=Path(folder)/location; spec=p.app_launch_spec(root)
+                # Windows runners may expose TEMP using an 8.3 short path.
+                root=Path(folder).resolve()/location; spec=p.app_launch_spec(root)
                 for name in ('target','launcher','icon'):
                     spec[name].parent.mkdir(parents=True,exist_ok=True); spec[name].touch()
                 native.calls.clear()
