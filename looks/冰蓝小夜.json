@@ -1,0 +1,291 @@
+{
+  "version": 1,
+  "name": "冰蓝小夜",
+  "screen": [
+    1920,
+    1200
+  ],
+  "settings": {
+    "intensity": 0.45,
+    "wind": 0.2,
+    "running": true,
+    "front_snow": false,
+    "auto_plow": true,
+    "visible": true
+  },
+  "decorations": [
+    {
+      "kind": "snowman",
+      "x": 1325,
+      "y": 1168,
+      "scale": 0.9,
+      "id": "0aa88b914db4",
+      "params": {},
+      "parent": "",
+      "window": "",
+      "offset_x": 0,
+      "offset_y": 0
+    },
+    {
+      "kind": "arms",
+      "x": 1325.0,
+      "y": 1050.1,
+      "scale": 0.9,
+      "id": "f5383bdeb24c",
+      "params": {
+        "_relative_scale": 1.0
+      },
+      "parent": "0aa88b914db4",
+      "window": "",
+      "offset_x": 0.0,
+      "offset_y": -131.00000000000009
+    },
+    {
+      "kind": "face",
+      "x": 1325.0,
+      "y": 993.4,
+      "scale": 0.9,
+      "id": "5b0756adba5f",
+      "params": {
+        "_relative_scale": 1.0
+      },
+      "parent": "0aa88b914db4",
+      "window": "",
+      "offset_x": 0.0,
+      "offset_y": -194.00000000000003
+    },
+    {
+      "kind": "nose",
+      "x": 1327.7,
+      "y": 1001.5,
+      "scale": 0.9,
+      "id": "aa116493db35",
+      "params": {
+        "_relative_scale": 1.0
+      },
+      "parent": "0aa88b914db4",
+      "window": "",
+      "offset_x": 3.0000000000000506,
+      "offset_y": -185.0
+    },
+    {
+      "kind": "tophat",
+      "x": 1325.0,
+      "y": 970.0,
+      "scale": 0.9,
+      "id": "a22b25ef494a",
+      "params": {
+        "_relative_scale": 1.0
+      },
+      "parent": "0aa88b914db4",
+      "window": "",
+      "offset_x": 0.0,
+      "offset_y": -220.0
+    },
+    {
+      "kind": "scarf",
+      "x": 1325.0,
+      "y": 1024.0,
+      "scale": 0.9,
+      "id": "defc2dc900af",
+      "params": {
+        "_relative_scale": 1.0
+      },
+      "parent": "0aa88b914db4",
+      "window": "",
+      "offset_x": 0.0,
+      "offset_y": -160.0
+    },
+    {
+      "kind": "mitten",
+      "x": 1249.4,
+      "y": 1045.6,
+      "scale": 0.7200000000000001,
+      "id": "d701698244e0",
+      "params": {
+        "_relative_scale": 0.8
+      },
+      "parent": "0aa88b914db4",
+      "window": "",
+      "offset_x": -83.9999999999999,
+      "offset_y": -136.00000000000009
+    },
+    {
+      "kind": "tree",
+      "x": 1651,
+      "y": 1168,
+      "scale": 1.03,
+      "id": "9e7e79da2604",
+      "params": {},
+      "parent": "",
+      "window": "",
+      "offset_x": 0,
+      "offset_y": 0
+    },
+    {
+      "kind": "star",
+      "x": 1651.0,
+      "y": 840.46,
+      "scale": 1.03,
+      "id": "b62689ff4e76",
+      "params": {
+        "color": "#8ABBCB",
+        "_relative_scale": 1.0
+      },
+      "parent": "9e7e79da2604",
+      "window": "",
+      "offset_x": 0.0,
+      "offset_y": -317.99999999999994
+    },
+    {
+      "kind": "bauble",
+      "x": 1620.1,
+      "y": 942.4300000000001,
+      "scale": 1.03,
+      "id": "d12fa488e3e5",
+      "params": {
+        "color": "#D45D60",
+        "_relative_scale": 1.0
+      },
+      "parent": "9e7e79da2604",
+      "window": "",
+      "offset_x": -30.00000000000009,
+      "offset_y": -218.99999999999994
+    },
+    {
+      "kind": "bauble",
+      "x": 1695.29,
+      "y": 986.72,
+      "scale": 1.03,
+      "id": "2e32e4c043bc",
+      "params": {
+        "color": "#DDBD77",
+        "_relative_scale": 1.0
+      },
+      "parent": "9e7e79da2604",
+      "window": "",
+      "offset_x": 42.999999999999964,
+      "offset_y": -175.99999999999997
+    },
+    {
+      "kind": "bauble",
+      "x": 1589.2,
+      "y": 1038.22,
+      "scale": 1.03,
+      "id": "f7fccf513982",
+      "params": {
+        "color": "#D45D60",
+        "_relative_scale": 1.0
+      },
+      "parent": "9e7e79da2604",
+      "window": "",
+      "offset_x": -59.99999999999996,
+      "offset_y": -125.99999999999997
+    },
+    {
+      "kind": "bauble",
+      "x": 1702.5,
+      "y": 1088.69,
+      "scale": 1.03,
+      "id": "851b8c10c684",
+      "params": {
+        "color": "#8ABBCB",
+        "_relative_scale": 1.0
+      },
+      "parent": "9e7e79da2604",
+      "window": "",
+      "offset_x": 50.0,
+      "offset_y": -76.99999999999994
+    },
+    {
+      "kind": "candy",
+      "x": 1632.46,
+      "y": 1045.43,
+      "scale": 0.927,
+      "id": "c301c59e0ca1",
+      "params": {
+        "color": "#8ABBCB",
+        "_relative_scale": 0.9
+      },
+      "parent": "9e7e79da2604",
+      "window": "",
+      "offset_x": -17.999999999999964,
+      "offset_y": -118.99999999999993
+    },
+    {
+      "kind": "bow",
+      "x": 1671.6,
+      "y": 928.01,
+      "scale": 0.721,
+      "id": "0454b6909c80",
+      "params": {
+        "color": "#8ABBCB",
+        "_relative_scale": 0.7
+      },
+      "parent": "9e7e79da2604",
+      "window": "",
+      "offset_x": 19.99999999999991,
+      "offset_y": -233.0
+    },
+    {
+      "kind": "present",
+      "x": 1576.84,
+      "y": 1164.91,
+      "scale": 1.03,
+      "id": "48fefe5aeb25",
+      "params": {
+        "color": "#8ABBCB",
+        "_relative_scale": 1.0
+      },
+      "parent": "9e7e79da2604",
+      "window": "",
+      "offset_x": -72.00000000000007,
+      "offset_y": -2.9999999999999205
+    },
+    {
+      "kind": "present",
+      "x": 1718.98,
+      "y": 1168.0,
+      "scale": 0.8240000000000001,
+      "id": "38ff35c37293",
+      "params": {
+        "color": "#8ABBCB",
+        "_relative_scale": 0.8
+      },
+      "parent": "9e7e79da2604",
+      "window": "",
+      "offset_x": 66.00000000000001,
+      "offset_y": 0.0
+    },
+    {
+      "kind": "plow",
+      "x": 844,
+      "y": 1168,
+      "scale": 0.8,
+      "id": "ed2af24b845f",
+      "params": {},
+      "parent": "",
+      "window": "",
+      "offset_x": 0,
+      "offset_y": 0
+    },
+    {
+      "kind": "lights",
+      "x": 998,
+      "y": 105,
+      "scale": 1,
+      "id": "10c9d7e747d6",
+      "params": {
+        "width": 520,
+        "layout": "swag",
+        "colorway": "ice",
+        "style": "mini",
+        "animation": "twinkle"
+      },
+      "parent": "",
+      "window": "",
+      "offset_x": 0,
+      "offset_y": 0
+    }
+  ]
+}
